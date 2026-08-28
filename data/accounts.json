@@ -1,0 +1,1125 @@
+[
+  {
+    "account_id": "ACC-001",
+    "company_name": "Acme Global Logistics",
+    "tier": "Enterprise",
+    "industry": "Logistics & Supply Chain",
+    "contract_start_date": "2024-01-15",
+    "renewal_date": "2026-10-01",
+    "arr_usd": 420000,
+    "assigned_tam": "Sarah Jenkins",
+    "assigned_csm": "David Ross",
+    "products_licensed": [
+      "AnalyticsHub",
+      "CloudSync",
+      "DataBridge Pro",
+      "WorkflowEngine"
+    ],
+    "health_score": 88,
+    "primary_contact": {
+      "name": "Alice Miller",
+      "email": "alice.miller@acmegloballo.com",
+      "role": "VP Procurement & Technology"
+    }
+  },
+  {
+    "account_id": "ACC-002",
+    "company_name": "Nexus Energy Holdings",
+    "tier": "Strategic",
+    "industry": "Energy & Utilities",
+    "contract_start_date": "2024-01-27",
+    "renewal_date": "2026-10-09",
+    "arr_usd": 850000,
+    "assigned_tam": "Michael Chang",
+    "assigned_csm": "Rachel Green",
+    "products_licensed": [
+      "AnalyticsHub",
+      "CloudSync",
+      "DataBridge Pro",
+      "SecureVault",
+      "WorkflowEngine"
+    ],
+    "health_score": 45,
+    "primary_contact": {
+      "name": "Bob Davis",
+      "email": "bob.davis@nexusenergyh.com",
+      "role": "Director of Enterprise Systems"
+    }
+  },
+  {
+    "account_id": "ACC-003",
+    "company_name": "Vanguard Financial Group",
+    "tier": "Enterprise",
+    "industry": "Financial Services",
+    "contract_start_date": "2024-02-08",
+    "renewal_date": "2026-10-17",
+    "arr_usd": 620000,
+    "assigned_tam": "Elena Rostova",
+    "assigned_csm": "James Wilson",
+    "products_licensed": [
+      "AnalyticsHub",
+      "CloudSync",
+      "DataBridge Pro",
+      "WorkflowEngine"
+    ],
+    "health_score": 92,
+    "primary_contact": {
+      "name": "Catherine Taylor",
+      "email": "catherine.taylor@vanguardfina.com",
+      "role": "VP Procurement & Technology"
+    }
+  },
+  {
+    "account_id": "ACC-004",
+    "company_name": "Apex Healthcare Systems",
+    "tier": "Strategic",
+    "industry": "Healthcare & Life Sciences",
+    "contract_start_date": "2024-02-20",
+    "renewal_date": "2026-10-25",
+    "arr_usd": 780000,
+    "assigned_tam": "Marcus Vance",
+    "assigned_csm": "Ananya Patel",
+    "products_licensed": [
+      "AnalyticsHub",
+      "CloudSync",
+      "DataBridge Pro",
+      "SecureVault",
+      "WorkflowEngine"
+    ],
+    "health_score": 58,
+    "primary_contact": {
+      "name": "Daniel Anderson",
+      "email": "daniel.anderson@apexhealthca.com",
+      "role": "Director of Enterprise Systems"
+    }
+  },
+  {
+    "account_id": "ACC-005",
+    "company_name": "Starlight Retail Corp",
+    "tier": "Enterprise",
+    "industry": "Retail & E-commerce",
+    "contract_start_date": "2024-03-03",
+    "renewal_date": "2026-11-02",
+    "arr_usd": 380000,
+    "assigned_tam": "Priya Sharma",
+    "assigned_csm": "Carlos Mendoza",
+    "products_licensed": [
+      "AnalyticsHub",
+      "CloudSync",
+      "DataBridge Pro",
+      "WorkflowEngine"
+    ],
+    "health_score": 76,
+    "primary_contact": {
+      "name": "Eva Thomas",
+      "email": "eva.thomas@starlightret.com",
+      "role": "VP Procurement & Technology"
+    }
+  },
+  {
+    "account_id": "ACC-006",
+    "company_name": "Hyperion Semiconductor",
+    "tier": "Strategic",
+    "industry": "Technology & Hardware",
+    "contract_start_date": "2024-03-15",
+    "renewal_date": "2026-11-10",
+    "arr_usd": 950000,
+    "assigned_tam": "Sarah Jenkins",
+    "assigned_csm": "David Ross",
+    "products_licensed": [
+      "AnalyticsHub",
+      "CloudSync",
+      "DataBridge Pro",
+      "SecureVault",
+      "WorkflowEngine"
+    ],
+    "health_score": 62,
+    "primary_contact": {
+      "name": "Frank Jackson",
+      "email": "frank.jackson@hyperionsemi.com",
+      "role": "Director of Enterprise Systems"
+    }
+  },
+  {
+    "account_id": "ACC-007",
+    "company_name": "BlueWave Telecom",
+    "tier": "Growth",
+    "industry": "Telecommunications",
+    "contract_start_date": "2024-03-27",
+    "renewal_date": "2026-11-18",
+    "arr_usd": 240000,
+    "assigned_tam": "Michael Chang",
+    "assigned_csm": "Rachel Green",
+    "products_licensed": [
+      "AnalyticsHub",
+      "SecureVault",
+      "WorkflowEngine"
+    ],
+    "health_score": 80,
+    "primary_contact": {
+      "name": "Grace White",
+      "email": "grace.white@bluewavetele.com",
+      "role": "VP Procurement & Technology"
+    }
+  },
+  {
+    "account_id": "ACC-008",
+    "company_name": "Pinnacle Manufacturing",
+    "tier": "Enterprise",
+    "industry": "Manufacturing & Automotive",
+    "contract_start_date": "2024-04-08",
+    "renewal_date": "2026-11-26",
+    "arr_usd": 510000,
+    "assigned_tam": "Elena Rostova",
+    "assigned_csm": "James Wilson",
+    "products_licensed": [
+      "AnalyticsHub",
+      "CloudSync",
+      "DataBridge Pro",
+      "WorkflowEngine"
+    ],
+    "health_score": 71,
+    "primary_contact": {
+      "name": "Henry Harris",
+      "email": "henry.harris@pinnaclemanu.com",
+      "role": "Director of Enterprise Systems"
+    }
+  },
+  {
+    "account_id": "ACC-009",
+    "company_name": "Zenith BioTech",
+    "tier": "Growth",
+    "industry": "Biotechnology",
+    "contract_start_date": "2024-04-20",
+    "renewal_date": "2026-12-04",
+    "arr_usd": 290000,
+    "assigned_tam": "Marcus Vance",
+    "assigned_csm": "Ananya Patel",
+    "products_licensed": [
+      "CloudSync",
+      "DataBridge Pro",
+      "WorkflowEngine"
+    ],
+    "health_score": 84,
+    "primary_contact": {
+      "name": "Alice Miller",
+      "email": "alice.miller@zenithbiotec.com",
+      "role": "VP Procurement & Technology"
+    }
+  },
+  {
+    "account_id": "ACC-010",
+    "company_name": "Atlas Aerospace",
+    "tier": "Strategic",
+    "industry": "Aerospace & Defense",
+    "contract_start_date": "2024-05-02",
+    "renewal_date": "2026-12-12",
+    "arr_usd": 1100000,
+    "assigned_tam": "Priya Sharma",
+    "assigned_csm": "Carlos Mendoza",
+    "products_licensed": [
+      "AnalyticsHub",
+      "CloudSync",
+      "DataBridge Pro",
+      "SecureVault",
+      "WorkflowEngine"
+    ],
+    "health_score": 69,
+    "primary_contact": {
+      "name": "Bob Davis",
+      "email": "bob.davis@atlasaerospa.com",
+      "role": "Director of Enterprise Systems"
+    }
+  },
+  {
+    "account_id": "ACC-011",
+    "company_name": "Summit Financial Partners",
+    "tier": "Growth",
+    "industry": "Banking & Investment",
+    "contract_start_date": "2024-05-14",
+    "renewal_date": "2026-12-20",
+    "arr_usd": 310000,
+    "assigned_tam": "Sarah Jenkins",
+    "assigned_csm": "David Ross",
+    "products_licensed": [
+      "AnalyticsHub",
+      "SecureVault",
+      "WorkflowEngine"
+    ],
+    "health_score": 85,
+    "primary_contact": {
+      "name": "Catherine Taylor",
+      "email": "catherine.taylor@summitfinanc.com",
+      "role": "VP Procurement & Technology"
+    }
+  },
+  {
+    "account_id": "ACC-012",
+    "company_name": "Beacon Pharmaceuticals",
+    "tier": "Enterprise",
+    "industry": "Pharmaceuticals",
+    "contract_start_date": "2024-05-26",
+    "renewal_date": "2026-12-28",
+    "arr_usd": 490000,
+    "assigned_tam": "Michael Chang",
+    "assigned_csm": "Rachel Green",
+    "products_licensed": [
+      "AnalyticsHub",
+      "DataBridge Pro",
+      "SecureVault",
+      "WorkflowEngine"
+    ],
+    "health_score": 77,
+    "primary_contact": {
+      "name": "Daniel Anderson",
+      "email": "daniel.anderson@beaconpharma.com",
+      "role": "Director of Enterprise Systems"
+    }
+  },
+  {
+    "account_id": "ACC-013",
+    "company_name": "Crestview Hospitality Group",
+    "tier": "Standard",
+    "industry": "Hospitality & Leisure",
+    "contract_start_date": "2024-06-07",
+    "renewal_date": "2027-01-05",
+    "arr_usd": 150000,
+    "assigned_tam": "Elena Rostova",
+    "assigned_csm": "James Wilson",
+    "products_licensed": [
+      "DataBridge Pro",
+      "SecureVault"
+    ],
+    "health_score": 89,
+    "primary_contact": {
+      "name": "Eva Thomas",
+      "email": "eva.thomas@crestviewhos.com",
+      "role": "VP Procurement & Technology"
+    }
+  },
+  {
+    "account_id": "ACC-014",
+    "company_name": "Ironclad Heavy Industries",
+    "tier": "Enterprise",
+    "industry": "Heavy Machinery",
+    "contract_start_date": "2024-06-19",
+    "renewal_date": "2027-01-13",
+    "arr_usd": 460000,
+    "assigned_tam": "Marcus Vance",
+    "assigned_csm": "Ananya Patel",
+    "products_licensed": [
+      "AnalyticsHub",
+      "CloudSync",
+      "DataBridge Pro",
+      "SecureVault"
+    ],
+    "health_score": 73,
+    "primary_contact": {
+      "name": "Frank Jackson",
+      "email": "frank.jackson@ironcladheav.com",
+      "role": "Director of Enterprise Systems"
+    }
+  },
+  {
+    "account_id": "ACC-015",
+    "company_name": "Novus Media & Entertainment",
+    "tier": "Standard",
+    "industry": "Media & Publishing",
+    "contract_start_date": "2024-07-01",
+    "renewal_date": "2027-01-21",
+    "arr_usd": 120000,
+    "assigned_tam": "Priya Sharma",
+    "assigned_csm": "Carlos Mendoza",
+    "products_licensed": [
+      "AnalyticsHub",
+      "WorkflowEngine"
+    ],
+    "health_score": 91,
+    "primary_contact": {
+      "name": "Grace White",
+      "email": "grace.white@novusmediaen.com",
+      "role": "VP Procurement & Technology"
+    }
+  },
+  {
+    "account_id": "ACC-016",
+    "company_name": "Quantum Software Labs",
+    "tier": "Growth",
+    "industry": "Software & Cloud Services",
+    "contract_start_date": "2024-07-13",
+    "renewal_date": "2027-01-29",
+    "arr_usd": 270000,
+    "assigned_tam": "Sarah Jenkins",
+    "assigned_csm": "David Ross",
+    "products_licensed": [
+      "AnalyticsHub",
+      "CloudSync",
+      "SecureVault"
+    ],
+    "health_score": 83,
+    "primary_contact": {
+      "name": "Henry Harris",
+      "email": "henry.harris@quantumsoftw.com",
+      "role": "Director of Enterprise Systems"
+    }
+  },
+  {
+    "account_id": "ACC-017",
+    "company_name": "Solaris Clean Energy",
+    "tier": "Growth",
+    "industry": "Renewables & Solar",
+    "contract_start_date": "2024-07-25",
+    "renewal_date": "2027-02-06",
+    "arr_usd": 230000,
+    "assigned_tam": "Michael Chang",
+    "assigned_csm": "Rachel Green",
+    "products_licensed": [
+      "AnalyticsHub",
+      "DataBridge Pro",
+      "WorkflowEngine"
+    ],
+    "health_score": 86,
+    "primary_contact": {
+      "name": "Alice Miller",
+      "email": "alice.miller@solarisclean.com",
+      "role": "VP Procurement & Technology"
+    }
+  },
+  {
+    "account_id": "ACC-018",
+    "company_name": "OmniCorp Global Retail",
+    "tier": "Enterprise",
+    "industry": "Retail & CPG",
+    "contract_start_date": "2024-08-06",
+    "renewal_date": "2027-02-14",
+    "arr_usd": 540000,
+    "assigned_tam": "Elena Rostova",
+    "assigned_csm": "James Wilson",
+    "products_licensed": [
+      "AnalyticsHub",
+      "CloudSync",
+      "SecureVault",
+      "WorkflowEngine"
+    ],
+    "health_score": 64,
+    "primary_contact": {
+      "name": "Bob Davis",
+      "email": "bob.davis@omnicorpglob.com",
+      "role": "Director of Enterprise Systems"
+    }
+  },
+  {
+    "account_id": "ACC-019",
+    "company_name": "Synergy Chemical Corp",
+    "tier": "Enterprise",
+    "industry": "Chemicals & Materials",
+    "contract_start_date": "2024-08-18",
+    "renewal_date": "2027-02-22",
+    "arr_usd": 430000,
+    "assigned_tam": "Marcus Vance",
+    "assigned_csm": "Ananya Patel",
+    "products_licensed": [
+      "CloudSync",
+      "DataBridge Pro",
+      "SecureVault",
+      "WorkflowEngine"
+    ],
+    "health_score": 79,
+    "primary_contact": {
+      "name": "Catherine Taylor",
+      "email": "catherine.taylor@synergychemi.com",
+      "role": "VP Procurement & Technology"
+    }
+  },
+  {
+    "account_id": "ACC-020",
+    "company_name": "Vortex Automotive Systems",
+    "tier": "Strategic",
+    "industry": "Automotive Parts",
+    "contract_start_date": "2024-08-30",
+    "renewal_date": "2027-03-02",
+    "arr_usd": 720000,
+    "assigned_tam": "Priya Sharma",
+    "assigned_csm": "Carlos Mendoza",
+    "products_licensed": [
+      "AnalyticsHub",
+      "CloudSync",
+      "DataBridge Pro",
+      "SecureVault",
+      "WorkflowEngine"
+    ],
+    "health_score": 67,
+    "primary_contact": {
+      "name": "Daniel Anderson",
+      "email": "daniel.anderson@vortexautomo.com",
+      "role": "Director of Enterprise Systems"
+    }
+  },
+  {
+    "account_id": "ACC-021",
+    "company_name": "Aegis Cyber Defense",
+    "tier": "Growth",
+    "industry": "Cybersecurity",
+    "contract_start_date": "2024-09-11",
+    "renewal_date": "2027-03-10",
+    "arr_usd": 340000,
+    "assigned_tam": "Sarah Jenkins",
+    "assigned_csm": "David Ross",
+    "products_licensed": [
+      "CloudSync",
+      "DataBridge Pro",
+      "WorkflowEngine"
+    ],
+    "health_score": 88,
+    "primary_contact": {
+      "name": "Eva Thomas",
+      "email": "eva.thomas@aegiscyberde.com",
+      "role": "VP Procurement & Technology"
+    }
+  },
+  {
+    "account_id": "ACC-022",
+    "company_name": "Pacific Maritime Fleet",
+    "tier": "Standard",
+    "industry": "Maritime Transportation",
+    "contract_start_date": "2024-09-23",
+    "renewal_date": "2027-03-18",
+    "arr_usd": 160000,
+    "assigned_tam": "Michael Chang",
+    "assigned_csm": "Rachel Green",
+    "products_licensed": [
+      "AnalyticsHub",
+      "WorkflowEngine"
+    ],
+    "health_score": 90,
+    "primary_contact": {
+      "name": "Frank Jackson",
+      "email": "frank.jackson@pacificmarit.com",
+      "role": "Director of Enterprise Systems"
+    }
+  },
+  {
+    "account_id": "ACC-023",
+    "company_name": "Terra Agriculture Group",
+    "tier": "Enterprise",
+    "industry": "AgTech & Commodities",
+    "contract_start_date": "2024-10-05",
+    "renewal_date": "2027-03-26",
+    "arr_usd": 390000,
+    "assigned_tam": "Elena Rostova",
+    "assigned_csm": "James Wilson",
+    "products_licensed": [
+      "AnalyticsHub",
+      "CloudSync",
+      "DataBridge Pro",
+      "SecureVault"
+    ],
+    "health_score": 75,
+    "primary_contact": {
+      "name": "Grace White",
+      "email": "grace.white@terraagricul.com",
+      "role": "VP Procurement & Technology"
+    }
+  },
+  {
+    "account_id": "ACC-024",
+    "company_name": "Horizon Consumer Goods",
+    "tier": "Growth",
+    "industry": "Consumer Packaged Goods",
+    "contract_start_date": "2024-10-17",
+    "renewal_date": "2027-04-03",
+    "arr_usd": 260000,
+    "assigned_tam": "Marcus Vance",
+    "assigned_csm": "Ananya Patel",
+    "products_licensed": [
+      "AnalyticsHub",
+      "CloudSync",
+      "SecureVault"
+    ],
+    "health_score": 82,
+    "primary_contact": {
+      "name": "Henry Harris",
+      "email": "henry.harris@horizonconsu.com",
+      "role": "Director of Enterprise Systems"
+    }
+  },
+  {
+    "account_id": "ACC-025",
+    "company_name": "Silverline Capital",
+    "tier": "Standard",
+    "industry": "Asset Management",
+    "contract_start_date": "2024-10-29",
+    "renewal_date": "2027-04-11",
+    "arr_usd": 180000,
+    "assigned_tam": "Priya Sharma",
+    "assigned_csm": "Carlos Mendoza",
+    "products_licensed": [
+      "DataBridge Pro",
+      "SecureVault"
+    ],
+    "health_score": 95,
+    "primary_contact": {
+      "name": "Alice Miller",
+      "email": "alice.miller@silverlineca.com",
+      "role": "VP Procurement & Technology"
+    }
+  },
+  {
+    "account_id": "ACC-026",
+    "company_name": "Aura Beauty & Cosmetics",
+    "tier": "Growth",
+    "industry": "Luxury Retail",
+    "contract_start_date": "2024-11-10",
+    "renewal_date": "2027-04-19",
+    "arr_usd": 220000,
+    "assigned_tam": "Sarah Jenkins",
+    "assigned_csm": "David Ross",
+    "products_licensed": [
+      "CloudSync",
+      "DataBridge Pro",
+      "WorkflowEngine"
+    ],
+    "health_score": 81,
+    "primary_contact": {
+      "name": "Bob Davis",
+      "email": "bob.davis@aurabeautyco.com",
+      "role": "Director of Enterprise Systems"
+    }
+  },
+  {
+    "account_id": "ACC-027",
+    "company_name": "Falcon Logistics Express",
+    "tier": "Enterprise",
+    "industry": "Freight & Distribution",
+    "contract_start_date": "2024-11-22",
+    "renewal_date": "2027-04-27",
+    "arr_usd": 480000,
+    "assigned_tam": "Michael Chang",
+    "assigned_csm": "Rachel Green",
+    "products_licensed": [
+      "AnalyticsHub",
+      "CloudSync",
+      "DataBridge Pro",
+      "SecureVault"
+    ],
+    "health_score": 72,
+    "primary_contact": {
+      "name": "Catherine Taylor",
+      "email": "catherine.taylor@falconlogist.com",
+      "role": "VP Procurement & Technology"
+    }
+  },
+  {
+    "account_id": "ACC-028",
+    "company_name": "NorthStar Mining Corp",
+    "tier": "Enterprise",
+    "industry": "Mining & Metals",
+    "contract_start_date": "2024-12-04",
+    "renewal_date": "2027-05-05",
+    "arr_usd": 410000,
+    "assigned_tam": "Elena Rostova",
+    "assigned_csm": "James Wilson",
+    "products_licensed": [
+      "AnalyticsHub",
+      "CloudSync",
+      "DataBridge Pro",
+      "WorkflowEngine"
+    ],
+    "health_score": 78,
+    "primary_contact": {
+      "name": "Daniel Anderson",
+      "email": "daniel.anderson@northstarmin.com",
+      "role": "Director of Enterprise Systems"
+    }
+  },
+  {
+    "account_id": "ACC-029",
+    "company_name": "Cascade Water Technologies",
+    "tier": "Standard",
+    "industry": "Environmental Services",
+    "contract_start_date": "2024-12-16",
+    "renewal_date": "2027-05-13",
+    "arr_usd": 140000,
+    "assigned_tam": "Marcus Vance",
+    "assigned_csm": "Ananya Patel",
+    "products_licensed": [
+      "CloudSync",
+      "SecureVault"
+    ],
+    "health_score": 87,
+    "primary_contact": {
+      "name": "Eva Thomas",
+      "email": "eva.thomas@cascadewater.com",
+      "role": "VP Procurement & Technology"
+    }
+  },
+  {
+    "account_id": "ACC-030",
+    "company_name": "Polaris Media Network",
+    "tier": "Growth",
+    "industry": "Digital Streaming",
+    "contract_start_date": "2024-12-28",
+    "renewal_date": "2027-05-21",
+    "arr_usd": 250000,
+    "assigned_tam": "Priya Sharma",
+    "assigned_csm": "Carlos Mendoza",
+    "products_licensed": [
+      "DataBridge Pro",
+      "SecureVault",
+      "WorkflowEngine"
+    ],
+    "health_score": 60,
+    "primary_contact": {
+      "name": "Frank Jackson",
+      "email": "frank.jackson@polarismedia.com",
+      "role": "Director of Enterprise Systems"
+    }
+  },
+  {
+    "account_id": "ACC-031",
+    "company_name": "Keystone Construction Group",
+    "tier": "Enterprise",
+    "industry": "Construction & Engineering",
+    "contract_start_date": "2025-01-09",
+    "renewal_date": "2027-05-29",
+    "arr_usd": 440000,
+    "assigned_tam": "Sarah Jenkins",
+    "assigned_csm": "David Ross",
+    "products_licensed": [
+      "CloudSync",
+      "DataBridge Pro",
+      "SecureVault",
+      "WorkflowEngine"
+    ],
+    "health_score": 74,
+    "primary_contact": {
+      "name": "Grace White",
+      "email": "grace.white@keystonecons.com",
+      "role": "VP Procurement & Technology"
+    }
+  },
+  {
+    "account_id": "ACC-032",
+    "company_name": "Metropolitan Health Trust",
+    "tier": "Enterprise",
+    "industry": "Hospital Networks",
+    "contract_start_date": "2025-01-21",
+    "renewal_date": "2027-06-06",
+    "arr_usd": 530000,
+    "assigned_tam": "Michael Chang",
+    "assigned_csm": "Rachel Green",
+    "products_licensed": [
+      "AnalyticsHub",
+      "CloudSync",
+      "SecureVault",
+      "WorkflowEngine"
+    ],
+    "health_score": 68,
+    "primary_contact": {
+      "name": "Henry Harris",
+      "email": "henry.harris@metropolitan.com",
+      "role": "Director of Enterprise Systems"
+    }
+  },
+  {
+    "account_id": "ACC-033",
+    "company_name": "Velocity Dynamics",
+    "tier": "Growth",
+    "industry": "Robotics & Automation",
+    "contract_start_date": "2025-02-02",
+    "renewal_date": "2027-06-14",
+    "arr_usd": 320000,
+    "assigned_tam": "Elena Rostova",
+    "assigned_csm": "James Wilson",
+    "products_licensed": [
+      "AnalyticsHub",
+      "DataBridge Pro",
+      "SecureVault"
+    ],
+    "health_score": 85,
+    "primary_contact": {
+      "name": "Alice Miller",
+      "email": "alice.miller@velocitydyna.com",
+      "role": "VP Procurement & Technology"
+    }
+  },
+  {
+    "account_id": "ACC-034",
+    "company_name": "Evergreen Timber & Paper",
+    "tier": "Standard",
+    "industry": "Forestry Products",
+    "contract_start_date": "2025-02-14",
+    "renewal_date": "2027-06-22",
+    "arr_usd": 130000,
+    "assigned_tam": "Marcus Vance",
+    "assigned_csm": "Ananya Patel",
+    "products_licensed": [
+      "CloudSync",
+      "DataBridge Pro"
+    ],
+    "health_score": 88,
+    "primary_contact": {
+      "name": "Bob Davis",
+      "email": "bob.davis@evergreentim.com",
+      "role": "Director of Enterprise Systems"
+    }
+  },
+  {
+    "account_id": "ACC-035",
+    "company_name": "Paramount Insurance Co",
+    "tier": "Enterprise",
+    "industry": "Insurance Services",
+    "contract_start_date": "2025-02-26",
+    "renewal_date": "2027-06-30",
+    "arr_usd": 590000,
+    "assigned_tam": "Priya Sharma",
+    "assigned_csm": "Carlos Mendoza",
+    "products_licensed": [
+      "CloudSync",
+      "DataBridge Pro",
+      "SecureVault",
+      "WorkflowEngine"
+    ],
+    "health_score": 70,
+    "primary_contact": {
+      "name": "Catherine Taylor",
+      "email": "catherine.taylor@paramountins.com",
+      "role": "VP Procurement & Technology"
+    }
+  },
+  {
+    "account_id": "ACC-036",
+    "company_name": "Alpha Robotics Inc",
+    "tier": "Growth",
+    "industry": "Industrial Automation",
+    "contract_start_date": "2025-03-10",
+    "renewal_date": "2027-07-08",
+    "arr_usd": 280000,
+    "assigned_tam": "Sarah Jenkins",
+    "assigned_csm": "David Ross",
+    "products_licensed": [
+      "AnalyticsHub",
+      "CloudSync",
+      "DataBridge Pro"
+    ],
+    "health_score": 83,
+    "primary_contact": {
+      "name": "Daniel Anderson",
+      "email": "daniel.anderson@alpharobotic.com",
+      "role": "Director of Enterprise Systems"
+    }
+  },
+  {
+    "account_id": "ACC-037",
+    "company_name": "Olympus Food & Beverage",
+    "tier": "Enterprise",
+    "industry": "Food Manufacturing",
+    "contract_start_date": "2025-03-22",
+    "renewal_date": "2027-07-16",
+    "arr_usd": 470000,
+    "assigned_tam": "Michael Chang",
+    "assigned_csm": "Rachel Green",
+    "products_licensed": [
+      "CloudSync",
+      "DataBridge Pro",
+      "SecureVault",
+      "WorkflowEngine"
+    ],
+    "health_score": 79,
+    "primary_contact": {
+      "name": "Eva Thomas",
+      "email": "eva.thomas@olympusfoodb.com",
+      "role": "VP Procurement & Technology"
+    }
+  },
+  {
+    "account_id": "ACC-038",
+    "company_name": "Sterling Legal Partners",
+    "tier": "Standard",
+    "industry": "Legal Services",
+    "contract_start_date": "2025-04-03",
+    "renewal_date": "2027-07-24",
+    "arr_usd": 170000,
+    "assigned_tam": "Elena Rostova",
+    "assigned_csm": "James Wilson",
+    "products_licensed": [
+      "SecureVault",
+      "WorkflowEngine"
+    ],
+    "health_score": 93,
+    "primary_contact": {
+      "name": "Frank Jackson",
+      "email": "frank.jackson@sterlinglega.com",
+      "role": "Director of Enterprise Systems"
+    }
+  },
+  {
+    "account_id": "ACC-039",
+    "company_name": "Frontier Communications",
+    "tier": "Growth",
+    "industry": "Broadband Networks",
+    "contract_start_date": "2025-04-15",
+    "renewal_date": "2027-08-01",
+    "arr_usd": 300000,
+    "assigned_tam": "Marcus Vance",
+    "assigned_csm": "Ananya Patel",
+    "products_licensed": [
+      "AnalyticsHub",
+      "CloudSync",
+      "DataBridge Pro"
+    ],
+    "health_score": 81,
+    "primary_contact": {
+      "name": "Grace White",
+      "email": "grace.white@frontiercomm.com",
+      "role": "VP Procurement & Technology"
+    }
+  },
+  {
+    "account_id": "ACC-040",
+    "company_name": "Sapphire Semiconductor",
+    "tier": "Enterprise",
+    "industry": "Microchip Design",
+    "contract_start_date": "2025-04-27",
+    "renewal_date": "2027-08-09",
+    "arr_usd": 560000,
+    "assigned_tam": "Priya Sharma",
+    "assigned_csm": "Carlos Mendoza",
+    "products_licensed": [
+      "AnalyticsHub",
+      "DataBridge Pro",
+      "SecureVault",
+      "WorkflowEngine"
+    ],
+    "health_score": 66,
+    "primary_contact": {
+      "name": "Henry Harris",
+      "email": "henry.harris@sapphiresemi.com",
+      "role": "Director of Enterprise Systems"
+    }
+  },
+  {
+    "account_id": "ACC-041",
+    "company_name": "Dynamic Packaging Corp",
+    "tier": "Standard",
+    "industry": "Packaging Materials",
+    "contract_start_date": "2025-05-09",
+    "renewal_date": "2027-08-17",
+    "arr_usd": 150000,
+    "assigned_tam": "Sarah Jenkins",
+    "assigned_csm": "David Ross",
+    "products_licensed": [
+      "AnalyticsHub",
+      "CloudSync"
+    ],
+    "health_score": 86,
+    "primary_contact": {
+      "name": "Alice Miller",
+      "email": "alice.miller@dynamicpacka.com",
+      "role": "VP Procurement & Technology"
+    }
+  },
+  {
+    "account_id": "ACC-042",
+    "company_name": "Triton Oil & Gas",
+    "tier": "Strategic",
+    "industry": "Petroleum Refining",
+    "contract_start_date": "2025-05-21",
+    "renewal_date": "2027-08-25",
+    "arr_usd": 880000,
+    "assigned_tam": "Michael Chang",
+    "assigned_csm": "Rachel Green",
+    "products_licensed": [
+      "AnalyticsHub",
+      "CloudSync",
+      "DataBridge Pro",
+      "SecureVault",
+      "WorkflowEngine"
+    ],
+    "health_score": 59,
+    "primary_contact": {
+      "name": "Bob Davis",
+      "email": "bob.davis@tritonoilgas.com",
+      "role": "Director of Enterprise Systems"
+    }
+  },
+  {
+    "account_id": "ACC-043",
+    "company_name": "Prime Health Alliance",
+    "tier": "Enterprise",
+    "industry": "Clinical Research",
+    "contract_start_date": "2025-06-02",
+    "renewal_date": "2027-09-02",
+    "arr_usd": 520000,
+    "assigned_tam": "Elena Rostova",
+    "assigned_csm": "James Wilson",
+    "products_licensed": [
+      "AnalyticsHub",
+      "CloudSync",
+      "DataBridge Pro",
+      "SecureVault"
+    ],
+    "health_score": 74,
+    "primary_contact": {
+      "name": "Catherine Taylor",
+      "email": "catherine.taylor@primehealtha.com",
+      "role": "VP Procurement & Technology"
+    }
+  },
+  {
+    "account_id": "ACC-044",
+    "company_name": "Bravura Entertainment",
+    "tier": "Standard",
+    "industry": "Gaming & Media",
+    "contract_start_date": "2025-06-14",
+    "renewal_date": "2027-09-10",
+    "arr_usd": 140000,
+    "assigned_tam": "Marcus Vance",
+    "assigned_csm": "Ananya Patel",
+    "products_licensed": [
+      "SecureVault",
+      "WorkflowEngine"
+    ],
+    "health_score": 90,
+    "primary_contact": {
+      "name": "Daniel Anderson",
+      "email": "daniel.anderson@bravuraenter.com",
+      "role": "Director of Enterprise Systems"
+    }
+  },
+  {
+    "account_id": "ACC-045",
+    "company_name": "Precision Instruments Ltd",
+    "tier": "Growth",
+    "industry": "Medical Devices",
+    "contract_start_date": "2025-06-26",
+    "renewal_date": "2027-09-18",
+    "arr_usd": 330000,
+    "assigned_tam": "Priya Sharma",
+    "assigned_csm": "Carlos Mendoza",
+    "products_licensed": [
+      "DataBridge Pro",
+      "SecureVault",
+      "WorkflowEngine"
+    ],
+    "health_score": 84,
+    "primary_contact": {
+      "name": "Eva Thomas",
+      "email": "eva.thomas@precisionins.com",
+      "role": "VP Procurement & Technology"
+    }
+  },
+  {
+    "account_id": "ACC-046",
+    "company_name": "Unified Freight Systems",
+    "tier": "Enterprise",
+    "industry": "Supply Chain Systems",
+    "contract_start_date": "2025-07-08",
+    "renewal_date": "2027-09-26",
+    "arr_usd": 460000,
+    "assigned_tam": "Sarah Jenkins",
+    "assigned_csm": "David Ross",
+    "products_licensed": [
+      "AnalyticsHub",
+      "DataBridge Pro",
+      "SecureVault",
+      "WorkflowEngine"
+    ],
+    "health_score": 71,
+    "primary_contact": {
+      "name": "Frank Jackson",
+      "email": "frank.jackson@unifiedfreig.com",
+      "role": "Director of Enterprise Systems"
+    }
+  },
+  {
+    "account_id": "ACC-047",
+    "company_name": "Redwood Cloud Solutions",
+    "tier": "Growth",
+    "industry": "Enterprise SaaS",
+    "contract_start_date": "2025-07-20",
+    "renewal_date": "2027-10-04",
+    "arr_usd": 290000,
+    "assigned_tam": "Michael Chang",
+    "assigned_csm": "Rachel Green",
+    "products_licensed": [
+      "DataBridge Pro",
+      "SecureVault",
+      "WorkflowEngine"
+    ],
+    "health_score": 87,
+    "primary_contact": {
+      "name": "Grace White",
+      "email": "grace.white@redwoodcloud.com",
+      "role": "VP Procurement & Technology"
+    }
+  },
+  {
+    "account_id": "ACC-048",
+    "company_name": "Golden Gate Logistics",
+    "tier": "Standard",
+    "industry": "Port Operations",
+    "contract_start_date": "2025-08-01",
+    "renewal_date": "2027-10-12",
+    "arr_usd": 160000,
+    "assigned_tam": "Elena Rostova",
+    "assigned_csm": "James Wilson",
+    "products_licensed": [
+      "AnalyticsHub",
+      "DataBridge Pro"
+    ],
+    "health_score": 89,
+    "primary_contact": {
+      "name": "Henry Harris",
+      "email": "henry.harris@goldengatelo.com",
+      "role": "Director of Enterprise Systems"
+    }
+  },
+  {
+    "account_id": "ACC-049",
+    "company_name": "Stratos Aerospace Tech",
+    "tier": "Strategic",
+    "industry": "Avionics Systems",
+    "contract_start_date": "2025-08-13",
+    "renewal_date": "2027-10-20",
+    "arr_usd": 790000,
+    "assigned_tam": "Marcus Vance",
+    "assigned_csm": "Ananya Patel",
+    "products_licensed": [
+      "AnalyticsHub",
+      "CloudSync",
+      "DataBridge Pro",
+      "SecureVault",
+      "WorkflowEngine"
+    ],
+    "health_score": 63,
+    "primary_contact": {
+      "name": "Alice Miller",
+      "email": "alice.miller@stratosaeros.com",
+      "role": "VP Procurement & Technology"
+    }
+  },
+  {
+    "account_id": "ACC-050",
+    "company_name": "Zenith Industrial Solutions",
+    "tier": "Enterprise",
+    "industry": "Factory Infrastructure",
+    "contract_start_date": "2025-08-25",
+    "renewal_date": "2027-10-28",
+    "arr_usd": 450000,
+    "assigned_tam": "Priya Sharma",
+    "assigned_csm": "Carlos Mendoza",
+    "products_licensed": [
+      "AnalyticsHub",
+      "CloudSync",
+      "DataBridge Pro",
+      "SecureVault"
+    ],
+    "health_score": 75,
+    "primary_contact": {
+      "name": "Bob Davis",
+      "email": "bob.davis@zenithindust.com",
+      "role": "Director of Enterprise Systems"
+    }
+  }
+]

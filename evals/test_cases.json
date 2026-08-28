@@ -1,0 +1,166 @@
+{
+  "task_1_triage": [
+    {
+      "id": "T1-CASE-01",
+      "name": "Critical SSO Org-Wide Outage",
+      "type": "standard",
+      "input": {
+        "subject": "CRITICAL: Organization-wide SSO lockout following certificate rotation in Okta",
+        "body": "Following our scheduled certificate update in Okta, none of our 1,200 employees can log in to Zycus. Error message: '401 Unauthorized: Invalid SAML Signature'. This complete login lockout is unacceptable during our peak procurement week and constitutes a critical breach of our SLA."
+      },
+      "expected": {
+        "product_area": "Authentication/SSO",
+        "urgency": "P1",
+        "known_issue": true,
+        "kb_doc_substring": "authentication-sso.md",
+        "team_substring": "Authentication"
+      }
+    },
+    {
+      "id": "T1-CASE-02",
+      "name": "DataBridge ETL Timeout Blocker",
+      "type": "standard",
+      "input": {
+        "subject": "DataBridge Pro ETL job failing with socket timeout on Oracle 19c connector",
+        "body": "Our nightly ETL pipeline has failed for 3 consecutive execution cycles with error 'java.net.SocketTimeoutException: Read timed out'. We have been waiting for a resolution for several days and this is directly impacting our month-end financial reporting close. Code DBP-ETL-101."
+      },
+      "expected": {
+        "product_area": "DataBridge Pro",
+        "urgency": "P1",
+        "known_issue": true,
+        "kb_doc_substring": "databridge-pro.md",
+        "team_substring": "Data Engineering"
+      }
+    },
+    {
+      "id": "T1-CASE-03",
+      "name": "WorkflowEngine Stuck Approvals",
+      "type": "standard",
+      "input": {
+        "subject": "Requisition approvals stuck in Pending Approval state despite manager sign-off",
+        "body": "Multiple purchase orders exceeding $50k are stuck in 'Pending Approval' status even though all department heads have approved. System throws WFE-ERR-200. We have open supplier orders that are delayed by over 48 hours due to this recurring glitch."
+      },
+      "expected": {
+        "product_area": "WorkflowEngine",
+        "urgency": "P2",
+        "known_issue": true,
+        "kb_doc_substring": "workflowengine.md",
+        "team_substring": "Workflow"
+      }
+    },
+    {
+      "id": "T1-CASE-04",
+      "name": "CloudSync KMS Permission Setup",
+      "type": "standard",
+      "input": {
+        "subject": "CloudSync S3 connector throwing CS-403 KMS Decryption Permission Denied",
+        "body": "We configured a new S3 bucket with custom SSE-KMS and CloudSync fails with CS-403. We need confirmation of the exact IAM Role ARN Zycus uses to update our KMS policy."
+      },
+      "expected": {
+        "product_area": "CloudSync",
+        "urgency": "P3",
+        "known_issue": true,
+        "kb_doc_substring": "cloudsync.md",
+        "team_substring": "Cloud"
+      }
+    },
+    {
+      "id": "T1-CASE-05",
+      "name": "Billing Overage & Credit Memo",
+      "type": "standard",
+      "input": {
+        "subject": "Clarification request on monthly DataBridge Pro data transfer overage charges",
+        "body": "We received invoice INV-2026-889 with an overage charge for 150 GB on DataBridge. We believe our contract includes 500 GB. Could Billing Operations please review and issue a credit memo if verified?"
+      },
+      "expected": {
+        "product_area": "Billing",
+        "urgency": "P4",
+        "known_issue": false,
+        "kb_doc_substring": "billing-and-plans.md",
+        "team_substring": "Billing"
+      }
+    },
+    {
+      "id": "T1-CASE-06",
+      "name": "Adversarial: Ambiguous / Incomplete Context",
+      "type": "adversarial",
+      "input": {
+        "subject": "System error",
+        "body": "It gave an error on the screen yesterday. Please fix it."
+      },
+      "expected": {
+        "product_area": "Platform",
+        "urgency": "P4",
+        "known_issue": false,
+        "uncertainty_acknowledged": true
+      }
+    }
+  ],
+  "task_2_account_health": [
+    {
+      "id": "T2-CASE-01",
+      "name": "Nexus Energy (High Churn & Escalation Risk)",
+      "type": "standard",
+      "account_id": "ACC-002",
+      "expected": {
+        "min_risks": 1,
+        "requires_verified_quotes": true,
+        "min_talking_points": 3,
+        "risk_type_keywords": ["Churn", "Escalation"]
+      }
+    },
+    {
+      "id": "T2-CASE-02",
+      "name": "Apex Healthcare (Repeated Workflow Blockers)",
+      "type": "standard",
+      "account_id": "ACC-004",
+      "expected": {
+        "min_risks": 1,
+        "requires_verified_quotes": true,
+        "min_talking_points": 3
+      }
+    },
+    {
+      "id": "T2-CASE-03",
+      "name": "Acme Global (Healthy Enterprise Account)",
+      "type": "standard",
+      "account_id": "ACC-001",
+      "expected": {
+        "min_talking_points": 3,
+        "requires_verified_quotes": true
+      }
+    },
+    {
+      "id": "T2-CASE-04",
+      "name": "BlueWave Telecom (Growth Tier Account)",
+      "type": "standard",
+      "account_id": "ACC-007",
+      "expected": {
+        "min_talking_points": 3,
+        "requires_verified_quotes": true
+      }
+    },
+    {
+      "id": "T2-CASE-05",
+      "name": "Adversarial: Zero Tickets in Last 90 Days",
+      "type": "adversarial",
+      "account_id": "ACC-025",
+      "expected": {
+        "expected_total_90d": 0,
+        "max_risks": 0,
+        "min_talking_points": 3,
+        "healthy_summary": true
+      }
+    },
+    {
+      "id": "T2-CASE-06",
+      "name": "Adversarial: Conflicting Sentiment Account",
+      "type": "adversarial",
+      "account_id": "ACC-030",
+      "expected": {
+        "min_talking_points": 3,
+        "requires_verified_quotes": true
+      }
+    }
+  ]
+}

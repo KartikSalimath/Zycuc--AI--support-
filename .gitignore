@@ -1,0 +1,23 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# Environment secrets
+.env
+
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Streamlit temporary files
+.streamlit/
+
+# OS temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log

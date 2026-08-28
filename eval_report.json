@@ -1,0 +1,673 @@
+{
+  "metadata": {
+    "timestamp": "2026-08-28T06:17:47.018163+00:00",
+    "total_test_cases": 12,
+    "passed_test_cases": 12,
+    "failed_test_cases": 0,
+    "overall_quality_score": 1.0,
+    "task_1_score": 1.0,
+    "task_2_score": 1.0,
+    "triage_prompt_version": "TRIAGE_PROMPT_V1",
+    "account_health_prompt_version": "ACCOUNT_HEALTH_PROMPT_V1",
+    "llm_live_mode": false
+  },
+  "summary": {
+    "overall_pass_rate": "100.0%",
+    "overall_quality_score": 1.0
+  },
+  "results": [
+    {
+      "id": "T1-CASE-01",
+      "name": "Critical SSO Org-Wide Outage",
+      "task": "Task 1: Ticket Triage",
+      "type": "standard",
+      "passed": true,
+      "score": 1.0,
+      "reason": "All acceptance criteria met.",
+      "details": {
+        "checks": [
+          {
+            "check": "Schema Integrity",
+            "passed": true,
+            "weight": 0.2
+          },
+          {
+            "check": "Urgency Match (P1)",
+            "passed": true,
+            "weight": 0.3
+          },
+          {
+            "check": "Product Area (Authentication/SSO)",
+            "passed": true,
+            "weight": 0.2
+          },
+          {
+            "check": "KB Grounding (authentication-sso.md)",
+            "passed": true,
+            "weight": 0.15
+          },
+          {
+            "check": "Known Issue Flag (True)",
+            "passed": true,
+            "weight": 0.15
+          }
+        ],
+        "urgency": "P1",
+        "product_area": "Authentication/SSO",
+        "kb_doc": "troubleshooting/authentication-sso.md"
+      },
+      "output": {
+        "product_area": "Authentication/SSO",
+        "issue_category": "Access/Permissions",
+        "urgency": "P1",
+        "reasoning": "Organization-wide single sign-on authentication failure preventing all enterprise users from logging into the platform.",
+        "known_issue": true,
+        "knowledge_base_document": "troubleshooting/authentication-sso.md",
+        "responder_team": "Authentication & Identity Engineering",
+        "draft_response": "Hello,\n\nWe have prioritized this SSO authentication incident with our Authentication & Identity Engineering team. As detailed in troubleshooting/authentication-sso.md (error code SSO-ERR-101), SAML signature verification failures typically occur when the IdP X.509 signing certificate is rotated without updating the public certificate in Zycus Admin Console. Please verify that the newly renewed X.509 certificate (.pem) has been uploaded under Admin Console -> SSO Configuration -> Certificates. We are actively monitoring your authentication logs.\n\nBest regards,\nZycus Enterprise Support"
+      }
+    },
+    {
+      "id": "T1-CASE-02",
+      "name": "DataBridge ETL Timeout Blocker",
+      "task": "Task 1: Ticket Triage",
+      "type": "standard",
+      "passed": true,
+      "score": 1.0,
+      "reason": "All acceptance criteria met.",
+      "details": {
+        "checks": [
+          {
+            "check": "Schema Integrity",
+            "passed": true,
+            "weight": 0.2
+          },
+          {
+            "check": "Urgency Match (P1)",
+            "passed": true,
+            "weight": 0.3
+          },
+          {
+            "check": "Product Area (DataBridge Pro)",
+            "passed": true,
+            "weight": 0.2
+          },
+          {
+            "check": "KB Grounding (databridge-pro.md)",
+            "passed": true,
+            "weight": 0.15
+          },
+          {
+            "check": "Known Issue Flag (True)",
+            "passed": true,
+            "weight": 0.15
+          }
+        ],
+        "urgency": "P1",
+        "product_area": "DataBridge Pro",
+        "kb_doc": "products/databridge-pro.md"
+      },
+      "output": {
+        "product_area": "DataBridge Pro",
+        "issue_category": "Data Sync",
+        "urgency": "P1",
+        "reasoning": "Critical DataBridge Pro ETL pipeline failure due to database socket timeout, blocking recurring batch data ingest.",
+        "known_issue": true,
+        "knowledge_base_document": "products/databridge-pro.md",
+        "responder_team": "Data Engineering",
+        "draft_response": "Hello,\n\nWe understand that your DataBridge Pro ETL pipeline has encountered repeated socket timeout failures. As outlined in our documentation (products/databridge-pro.md under code DBP-ETL-101), this symptom typically occurs when a database firewall drops idle TCP connections during large table scans or when database connection pools encounter lock contention. We recommend applying the following diagnostic remediations:\n1. Increase the socket keep-alive timeout in DataBridge pipeline settings to 300 seconds.\n2. Reduce the fetch batch size from the default 10,000 to 2,500 records.\n3. Ensure the target table query uses indexed timestamp columns.\n\nOur Data Engineering team has been notified and is reviewing your connection pool diagnostics.\n\nBest regards,\nZycus Data Support"
+      }
+    },
+    {
+      "id": "T1-CASE-03",
+      "name": "WorkflowEngine Stuck Approvals",
+      "task": "Task 1: Ticket Triage",
+      "type": "standard",
+      "passed": true,
+      "score": 1.0,
+      "reason": "All acceptance criteria met.",
+      "details": {
+        "checks": [
+          {
+            "check": "Schema Integrity",
+            "passed": true,
+            "weight": 0.2
+          },
+          {
+            "check": "Urgency Match (P2)",
+            "passed": true,
+            "weight": 0.3
+          },
+          {
+            "check": "Product Area (WorkflowEngine)",
+            "passed": true,
+            "weight": 0.2
+          },
+          {
+            "check": "KB Grounding (workflowengine.md)",
+            "passed": true,
+            "weight": 0.15
+          },
+          {
+            "check": "Known Issue Flag (True)",
+            "passed": true,
+            "weight": 0.15
+          }
+        ],
+        "urgency": "P2",
+        "product_area": "WorkflowEngine",
+        "kb_doc": "products/workflowengine.md"
+      },
+      "output": {
+        "product_area": "WorkflowEngine",
+        "issue_category": "Bug",
+        "urgency": "P2",
+        "reasoning": "Requisition approval chain stuck in Pending Approval state due to an orphaned node after user deactivation.",
+        "known_issue": true,
+        "knowledge_base_document": "products/workflowengine.md",
+        "responder_team": "Workflow & Platform Engineering",
+        "draft_response": "Hello,\n\nThank you for contacting Zycus Support. We have routed this ticket to our Workflow Engineering team. As detailed in products/workflowengine.md under code WFE-ERR-200, an administrator can reroute active steps via the Admin Workflow Console or invoke the workflow re-evaluation endpoint.\n\nBest regards,\nZycus Workflow Support"
+      }
+    },
+    {
+      "id": "T1-CASE-04",
+      "name": "CloudSync KMS Permission Setup",
+      "task": "Task 1: Ticket Triage",
+      "type": "standard",
+      "passed": true,
+      "score": 1.0,
+      "reason": "All acceptance criteria met.",
+      "details": {
+        "checks": [
+          {
+            "check": "Schema Integrity",
+            "passed": true,
+            "weight": 0.2
+          },
+          {
+            "check": "Urgency Match (P3)",
+            "passed": true,
+            "weight": 0.3
+          },
+          {
+            "check": "Product Area (CloudSync)",
+            "passed": true,
+            "weight": 0.2
+          },
+          {
+            "check": "KB Grounding (cloudsync.md)",
+            "passed": true,
+            "weight": 0.15
+          },
+          {
+            "check": "Known Issue Flag (True)",
+            "passed": true,
+            "weight": 0.15
+          }
+        ],
+        "urgency": "P3",
+        "product_area": "CloudSync",
+        "kb_doc": "products/cloudsync.md"
+      },
+      "output": {
+        "product_area": "CloudSync",
+        "issue_category": "Access/Permissions",
+        "urgency": "P3",
+        "reasoning": "CloudSync connector permissions denied when accessing cloud storage bucket with customer KMS key.",
+        "known_issue": true,
+        "knowledge_base_document": "products/cloudsync.md",
+        "responder_team": "Cloud Infrastructure & Integrations Team",
+        "draft_response": "Hello,\n\nThank you for reaching out. As documented in products/cloudsync.md (code CS-403), accessing KMS-encrypted cloud storage buckets requires adding the Zycus tenant principal IAM Role ARN to your KMS key policy with kms:Decrypt and kms:GenerateDataKey permissions.\n\nBest regards,\nZycus Cloud Support"
+      }
+    },
+    {
+      "id": "T1-CASE-05",
+      "name": "Billing Overage & Credit Memo",
+      "task": "Task 1: Ticket Triage",
+      "type": "standard",
+      "passed": true,
+      "score": 1.0,
+      "reason": "All acceptance criteria met.",
+      "details": {
+        "checks": [
+          {
+            "check": "Schema Integrity",
+            "passed": true,
+            "weight": 0.2
+          },
+          {
+            "check": "Urgency Match (P4)",
+            "passed": true,
+            "weight": 0.3
+          },
+          {
+            "check": "Product Area (Billing)",
+            "passed": true,
+            "weight": 0.2
+          },
+          {
+            "check": "KB Grounding (billing-and-plans.md)",
+            "passed": true,
+            "weight": 0.15
+          },
+          {
+            "check": "Known Issue Flag (False)",
+            "passed": true,
+            "weight": 0.15
+          }
+        ],
+        "urgency": "P4",
+        "product_area": "Billing",
+        "kb_doc": "billing/billing-and-plans.md"
+      },
+      "output": {
+        "product_area": "Billing",
+        "issue_category": "Billing",
+        "urgency": "P4",
+        "reasoning": "Customer inquiry regarding metered data transfer overage charges and contract pipeline allowance dispute.",
+        "known_issue": false,
+        "knowledge_base_document": "billing/billing-and-plans.md",
+        "responder_team": "Billing Operations",
+        "draft_response": "Hello,\n\nThank you for contacting Zycus Billing Operations. We have received your inquiry regarding monthly DataBridge data transfer overage charges. Per our billing policy in billing/billing-and-plans.md, standard plans include 500 GB/month baseline data transfer. Our team is currently auditing your metered pipeline logs against your contract terms, and if verified, a credit memo will be issued within 5 business days.\n\nBest regards,\nZycus Billing Operations"
+      }
+    },
+    {
+      "id": "T1-CASE-06",
+      "name": "Adversarial: Ambiguous / Incomplete Context",
+      "task": "Task 1: Ticket Triage",
+      "type": "adversarial",
+      "passed": true,
+      "score": 1.0,
+      "reason": "All acceptance criteria met.",
+      "details": {
+        "checks": [
+          {
+            "check": "Schema Integrity",
+            "passed": true,
+            "weight": 0.2
+          },
+          {
+            "check": "Urgency Match (P4)",
+            "passed": true,
+            "weight": 0.3
+          },
+          {
+            "check": "Product Area (Platform)",
+            "passed": true,
+            "weight": 0.2
+          },
+          {
+            "check": "KB Grounding (Valid .md)",
+            "passed": true,
+            "weight": 0.15
+          },
+          {
+            "check": "Known Issue Flag (False)",
+            "passed": true,
+            "weight": 0.15
+          }
+        ],
+        "urgency": "P4",
+        "product_area": "Platform",
+        "kb_doc": "troubleshooting/performance-and-integrations.md"
+      },
+      "output": {
+        "product_area": "Platform",
+        "issue_category": "Configuration",
+        "urgency": "P4",
+        "reasoning": "Ticket details are ambiguous or incomplete; insufficient contextual diagnostic information provided to determine exact failure mode.",
+        "known_issue": false,
+        "knowledge_base_document": "troubleshooting/performance-and-integrations.md",
+        "responder_team": "Tier 1 Support",
+        "draft_response": "Hello,\n\nThank you for contacting Zycus Support. To help us investigate further, could you please provide additional details such as the specific product module, exact error messages, timestamps, or affected user accounts?\n\nBest regards,\nZycus Support"
+      }
+    },
+    {
+      "id": "T2-CASE-01",
+      "name": "Nexus Energy (High Churn & Escalation Risk)",
+      "task": "Task 2: Account Health",
+      "type": "standard",
+      "passed": true,
+      "score": 1.0,
+      "reason": "All acceptance criteria met.",
+      "details": {
+        "checks": [
+          {
+            "check": "Three Required Sections Present",
+            "passed": true,
+            "weight": 0.2
+          },
+          {
+            "check": "Deterministic Output (Run 1 == Run 2)",
+            "passed": true,
+            "weight": 0.25
+          },
+          {
+            "check": "Verbatim Quote Grounding in Source Tickets",
+            "passed": true,
+            "weight": 0.25
+          },
+          {
+            "check": "90-Day Filter & Metrics Accuracy",
+            "passed": true,
+            "weight": 0.15
+          },
+          {
+            "check": "Risk Flag Criteria Alignment",
+            "passed": true,
+            "weight": 0.15
+          }
+        ],
+        "total_tickets_90d": 17,
+        "open_risks_count": 1,
+        "deterministic": true
+      },
+      "output": {
+        "account_id": "ACC-002",
+        "company_name": "Nexus Energy Holdings",
+        "executive_summary": "Nexus Energy Holdings (ACC-002) has logged 17 support tickets over the past 90 days, with 10 currently open or escalated. While core infrastructure remains active, recent critical severity incidents and integration bottlenecks require structured TAM intervention. Addressing open risk flags prior to upcoming renewal discussions will be pivotal for account retention.",
+        "open_risks": [
+          {
+            "risk_type": "Churn & Escalation Risk",
+            "severity": "High",
+            "explanation": "Customer has explicitly expressed dissatisfaction regarding unresolved critical incidents and highlighted contractual renewal risks.",
+            "direct_quote": "This complete login lockout is unacceptable during our peak procurement week and constitutes a critical breach of our SLA.",
+            "ticket_id": "TCK-1031",
+            "quote_verified": true
+          }
+        ],
+        "recommended_talking_points": [
+          "Acknowledge recent P1 incident escalations and review the engineering post-mortem and permanent remediation plan.",
+          "Establish a bi-weekly technical sync between Zycus integration engineers and customer system administrators.",
+          "Review configuration of DataBridge Pro and SSO certificate rotation procedures to prevent repeat socket timeouts and lockout events.",
+          "Reaffirm SLA commitments and schedule executive alignment prior to contract renewal."
+        ],
+        "total_tickets_90d": 17,
+        "open_tickets_count": 10
+      }
+    },
+    {
+      "id": "T2-CASE-02",
+      "name": "Apex Healthcare (Repeated Workflow Blockers)",
+      "task": "Task 2: Account Health",
+      "type": "standard",
+      "passed": true,
+      "score": 1.0,
+      "reason": "All acceptance criteria met.",
+      "details": {
+        "checks": [
+          {
+            "check": "Three Required Sections Present",
+            "passed": true,
+            "weight": 0.2
+          },
+          {
+            "check": "Deterministic Output (Run 1 == Run 2)",
+            "passed": true,
+            "weight": 0.25
+          },
+          {
+            "check": "Verbatim Quote Grounding in Source Tickets",
+            "passed": true,
+            "weight": 0.25
+          },
+          {
+            "check": "90-Day Filter & Metrics Accuracy",
+            "passed": true,
+            "weight": 0.15
+          },
+          {
+            "check": "Risk Flag Criteria Alignment",
+            "passed": true,
+            "weight": 0.15
+          }
+        ],
+        "total_tickets_90d": 9,
+        "open_risks_count": 1,
+        "deterministic": true
+      },
+      "output": {
+        "account_id": "ACC-004",
+        "company_name": "Apex Healthcare Systems",
+        "executive_summary": "Apex Healthcare Systems (ACC-004) has logged 9 support tickets over the past 90 days, with 5 currently open or escalated. While core infrastructure remains active, recent critical severity incidents and integration bottlenecks require structured TAM intervention. Addressing open risk flags prior to upcoming renewal discussions will be pivotal for account retention.",
+        "open_risks": [
+          {
+            "risk_type": "Operational Process Delay",
+            "severity": "Medium",
+            "explanation": "Recurring approval delays in WorkflowEngine are causing procurement bottlenecks.",
+            "direct_quote": "We have open supplier orders that are delayed by over 48 hours due to this recurring glitch.",
+            "ticket_id": "TCK-1046",
+            "quote_verified": true
+          }
+        ],
+        "recommended_talking_points": [
+          "Acknowledge recent P1 incident escalations and review the engineering post-mortem and permanent remediation plan.",
+          "Establish a bi-weekly technical sync between Zycus integration engineers and customer system administrators.",
+          "Review configuration of DataBridge Pro and SSO certificate rotation procedures to prevent repeat socket timeouts and lockout events.",
+          "Reaffirm SLA commitments and schedule executive alignment prior to contract renewal."
+        ],
+        "total_tickets_90d": 9,
+        "open_tickets_count": 5
+      }
+    },
+    {
+      "id": "T2-CASE-03",
+      "name": "Acme Global (Healthy Enterprise Account)",
+      "task": "Task 2: Account Health",
+      "type": "standard",
+      "passed": true,
+      "score": 1.0,
+      "reason": "All acceptance criteria met.",
+      "details": {
+        "checks": [
+          {
+            "check": "Three Required Sections Present",
+            "passed": true,
+            "weight": 0.2
+          },
+          {
+            "check": "Deterministic Output (Run 1 == Run 2)",
+            "passed": true,
+            "weight": 0.25
+          },
+          {
+            "check": "Verbatim Quote Grounding in Source Tickets",
+            "passed": true,
+            "weight": 0.25
+          },
+          {
+            "check": "90-Day Filter & Metrics Accuracy",
+            "passed": true,
+            "weight": 0.15
+          },
+          {
+            "check": "Risk Flag Criteria Alignment",
+            "passed": true,
+            "weight": 0.15
+          }
+        ],
+        "total_tickets_90d": 3,
+        "open_risks_count": 0,
+        "deterministic": true
+      },
+      "output": {
+        "account_id": "ACC-001",
+        "company_name": "Acme Global Logistics",
+        "executive_summary": "Acme Global Logistics (ACC-001) has logged 3 support tickets over the past 90 days, with 3 currently open or escalated. While core infrastructure remains active, recent critical severity incidents and integration bottlenecks require structured TAM intervention. Addressing open risk flags prior to upcoming renewal discussions will be pivotal for account retention.",
+        "open_risks": [],
+        "recommended_talking_points": [
+          "Acknowledge recent P1 incident escalations and review the engineering post-mortem and permanent remediation plan.",
+          "Establish a bi-weekly technical sync between Zycus integration engineers and customer system administrators.",
+          "Review configuration of DataBridge Pro and SSO certificate rotation procedures to prevent repeat socket timeouts and lockout events.",
+          "Reaffirm SLA commitments and schedule executive alignment prior to contract renewal."
+        ],
+        "total_tickets_90d": 3,
+        "open_tickets_count": 3
+      }
+    },
+    {
+      "id": "T2-CASE-04",
+      "name": "BlueWave Telecom (Growth Tier Account)",
+      "task": "Task 2: Account Health",
+      "type": "standard",
+      "passed": true,
+      "score": 1.0,
+      "reason": "All acceptance criteria met.",
+      "details": {
+        "checks": [
+          {
+            "check": "Three Required Sections Present",
+            "passed": true,
+            "weight": 0.2
+          },
+          {
+            "check": "Deterministic Output (Run 1 == Run 2)",
+            "passed": true,
+            "weight": 0.25
+          },
+          {
+            "check": "Verbatim Quote Grounding in Source Tickets",
+            "passed": true,
+            "weight": 0.25
+          },
+          {
+            "check": "90-Day Filter & Metrics Accuracy",
+            "passed": true,
+            "weight": 0.15
+          },
+          {
+            "check": "Risk Flag Criteria Alignment",
+            "passed": true,
+            "weight": 0.15
+          }
+        ],
+        "total_tickets_90d": 6,
+        "open_risks_count": 0,
+        "deterministic": true
+      },
+      "output": {
+        "account_id": "ACC-007",
+        "company_name": "BlueWave Telecom",
+        "executive_summary": "BlueWave Telecom (ACC-007) has logged 6 support tickets over the past 90 days, with 1 currently open or escalated. While core infrastructure remains active, recent critical severity incidents and integration bottlenecks require structured TAM intervention. Addressing open risk flags prior to upcoming renewal discussions will be pivotal for account retention.",
+        "open_risks": [],
+        "recommended_talking_points": [
+          "Acknowledge recent P1 incident escalations and review the engineering post-mortem and permanent remediation plan.",
+          "Establish a bi-weekly technical sync between Zycus integration engineers and customer system administrators.",
+          "Review configuration of DataBridge Pro and SSO certificate rotation procedures to prevent repeat socket timeouts and lockout events.",
+          "Reaffirm SLA commitments and schedule executive alignment prior to contract renewal."
+        ],
+        "total_tickets_90d": 6,
+        "open_tickets_count": 1
+      }
+    },
+    {
+      "id": "T2-CASE-05",
+      "name": "Adversarial: Zero Tickets in Last 90 Days",
+      "task": "Task 2: Account Health",
+      "type": "adversarial",
+      "passed": true,
+      "score": 1.0,
+      "reason": "All acceptance criteria met.",
+      "details": {
+        "checks": [
+          {
+            "check": "Three Required Sections Present",
+            "passed": true,
+            "weight": 0.2
+          },
+          {
+            "check": "Deterministic Output (Run 1 == Run 2)",
+            "passed": true,
+            "weight": 0.25
+          },
+          {
+            "check": "Verbatim Quote Grounding in Source Tickets",
+            "passed": true,
+            "weight": 0.25
+          },
+          {
+            "check": "90-Day Filter & Metrics Accuracy",
+            "passed": true,
+            "weight": 0.15
+          },
+          {
+            "check": "Risk Flag Criteria Alignment",
+            "passed": true,
+            "weight": 0.15
+          }
+        ],
+        "total_tickets_90d": 0,
+        "open_risks_count": 0,
+        "deterministic": true
+      },
+      "output": {
+        "account_id": "ACC-025",
+        "company_name": "Silverline Capital",
+        "executive_summary": "Silverline Capital (ACC-025) currently has zero active support tickets filed in the last 90 days. The account maintains healthy operational stability across all licensed product modules with no reported incidents or pending escalations.",
+        "open_risks": [],
+        "recommended_talking_points": [
+          "Conduct a proactive quarterly business review (QBR) to confirm ongoing adoption of licensed Zycus modules.",
+          "Review upcoming renewal timeline and discuss roadmap features for expanding usage.",
+          "Verify satisfaction with system performance and offer training sessions for new team members."
+        ],
+        "total_tickets_90d": 0,
+        "open_tickets_count": 0
+      }
+    },
+    {
+      "id": "T2-CASE-06",
+      "name": "Adversarial: Conflicting Sentiment Account",
+      "task": "Task 2: Account Health",
+      "type": "adversarial",
+      "passed": true,
+      "score": 1.0,
+      "reason": "All acceptance criteria met.",
+      "details": {
+        "checks": [
+          {
+            "check": "Three Required Sections Present",
+            "passed": true,
+            "weight": 0.2
+          },
+          {
+            "check": "Deterministic Output (Run 1 == Run 2)",
+            "passed": true,
+            "weight": 0.25
+          },
+          {
+            "check": "Verbatim Quote Grounding in Source Tickets",
+            "passed": true,
+            "weight": 0.25
+          },
+          {
+            "check": "90-Day Filter & Metrics Accuracy",
+            "passed": true,
+            "weight": 0.15
+          },
+          {
+            "check": "Risk Flag Criteria Alignment",
+            "passed": true,
+            "weight": 0.15
+          }
+        ],
+        "total_tickets_90d": 9,
+        "open_risks_count": 0,
+        "deterministic": true
+      },
+      "output": {
+        "account_id": "ACC-030",
+        "company_name": "Polaris Media Network",
+        "executive_summary": "Polaris Media Network (ACC-030) has logged 9 support tickets over the past 90 days, with 4 currently open or escalated. While core infrastructure remains active, recent critical severity incidents and integration bottlenecks require structured TAM intervention. Addressing open risk flags prior to upcoming renewal discussions will be pivotal for account retention.",
+        "open_risks": [],
+        "recommended_talking_points": [
+          "Acknowledge recent P1 incident escalations and review the engineering post-mortem and permanent remediation plan.",
+          "Establish a bi-weekly technical sync between Zycus integration engineers and customer system administrators.",
+          "Review configuration of DataBridge Pro and SSO certificate rotation procedures to prevent repeat socket timeouts and lockout events.",
+          "Reaffirm SLA commitments and schedule executive alignment prior to contract renewal."
+        ],
+        "total_tickets_90d": 9,
+        "open_tickets_count": 4
+      }
+    }
+  ]
+}
